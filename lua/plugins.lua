@@ -573,6 +573,7 @@ require("blink.cmp").setup({
             end,
         },
         ghost_text = { enabled = true },
+        list = { selection = { auto_insert = false } },
         menu = {
             draw = {
                 components = {
