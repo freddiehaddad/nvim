@@ -14,7 +14,7 @@ local startup_header =
         ▀▀▀▀▀]]
 local startup_footer =
 [[▀ ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀ ▀ ▀▀▀▀▀▀▀▀▀▀▀▀▀ ▀
-                                      n e o v i m]]
+                                        n e r o  ]]
 
 local h = require("helpers")
 local map = h.map
