@@ -81,10 +81,10 @@ Use `<leader>pu` to update plugins.
 | [blink.cmp]                   | Completion with ghost text and signature help               |
 | [mini.nvim]                   | Icons, pairs, surround, move, statusline, sessions, starter |
 | [plenary.nvim]                | Lua utility functions (telescope.nvim dependency)           |
-| [telescope.nvim]              | Fuzzy finder over lists (files, grep, LSP, git, etc.)        |
-| [telescope-fzf-native.nvim]   | Native fzf-algorithm sorter for Telescope                    |
-| [telescope-ui-select.nvim]    | Renders `vim.ui.select` (e.g. code actions) via Telescope    |
-| [telescope-live-grep-args.nvim] | Interactive ripgrep flags/globs in Telescope live grep     |
+| [telescope.nvim]              | Fuzzy finder over lists (files, grep, LSP, git, etc.)       |
+| [telescope-fzf-native.nvim]   | Native fzf-algorithm sorter for Telescope                   |
+| [telescope-ui-select.nvim]    | Renders `vim.ui.select` (e.g. code actions) via Telescope   |
+| [telescope-live-grep-args.nvim] | Interactive ripgrep flags/globs in Telescope live grep    |
 | [gitsigns.nvim]               | Git signs, hunk navigation, staging, and blame              |
 | [render-markdown.nvim]        | In-buffer markdown rendering with code, table, and callouts |
 | [nvim-dap]                    | Debug adapter protocol client                               |
