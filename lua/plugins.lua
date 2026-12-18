@@ -651,7 +651,7 @@ telescope.setup({
     defaults = {
         borderchars = { "─", "│", "─", "│", "┌", "┐", "┘", "└" },
         prompt_prefix = " ",
-        selection_caret = "❯ ",
+        selection_caret = "> ",
         multi_icon = "✓ ",
         mappings = {
             i = {
