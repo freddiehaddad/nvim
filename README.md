@@ -86,7 +86,6 @@ Use `<leader>pu` to update plugins.
 | [telescope-ui-select.nvim]    | Renders `vim.ui.select` (e.g. code actions) via Telescope   |
 | [telescope-live-grep-args.nvim] | Interactive ripgrep flags/globs in Telescope live grep    |
 | [gitsigns.nvim]               | Git signs, hunk navigation, staging, and blame              |
-| [render-markdown.nvim]        | In-buffer markdown rendering with code, table, and callouts |
 | [nvim-dap]                    | Debug adapter protocol client                               |
 | [nvim-dap-view]               | Modern debugging UI                                         |
 
@@ -207,12 +206,6 @@ Leader is `<Space>`.
 | `<C-s>`      | Show / toggle signature help |
 | `<C-e>`      | Toggle completion menu       |
 
-### Markdown (markdown buffers only)
-
-| Key             | Action                     |
-| --------------- | -------------------------- |
-| `<leader>mp`    | Toggle markdown render     |
-
 ### Debugging (Rust buffers only)
 
 | Key             | Action                   |
@@ -300,7 +293,6 @@ This removes the vim.pack plugin directory and `nvim-pack-lock.json`.
 [telescope-ui-select.nvim]: https://github.com/nvim-telescope/telescope-ui-select.nvim
 [telescope-live-grep-args.nvim]: https://github.com/nvim-telescope/telescope-live-grep-args.nvim
 [gitsigns.nvim]: https://github.com/lewis6991/gitsigns.nvim
-[render-markdown.nvim]: https://github.com/MeanderingProgrammer/render-markdown.nvim
 [nvim-dap]: https://github.com/mfussenegger/nvim-dap
 [nvim-dap-view]: https://github.com/igorlfs/nvim-dap-view
 [ripgrep]: https://github.com/BurntSushi/ripgrep
