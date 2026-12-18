@@ -77,8 +77,7 @@ vim.pack.add({
     "https://github.com/nvim-telescope/telescope-live-grep-args.nvim", -- interactive rg args/globs in live grep
     "https://github.com/lewis6991/gitsigns.nvim",
     "https://github.com/mfussenegger/nvim-dap",
-    { src = "https://github.com/igorlfs/nvim-dap-view",              version = vim.version.range("1.x") },
-    { src = "https://github.com/freddiehaddad/render-markdown.nvim", version = "feature/conceal-aware-wrap" },
+    { src = "https://github.com/igorlfs/nvim-dap-view", version = vim.version.range("1.x") },
 })
 
 map("<leader>pu", vim.pack.update, "Update plugins")
